@@ -1,0 +1,67 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Informed Consent Letter</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+<input type="hidden" name="is_mobile" id="is_mobile">
+
+<p><b>Procedures</b></p>
+    <p>
+        This study consists of two parts. In the first part, you will read brief texts about a topic and then answer
+        some related questions. In the second part, you will answer questions about yourself.
+    </p>
+<p><b>Participation</b></p>
+    <p>
+        Participation in this study is entirely voluntary. You have the right to withdraw at any time or refuse to
+        participate without jeopardy to future participation in other studies conducted by us.
+    </p>
+
+    <p>
+        We estimate that your participation will be of a maximum of 10 minutes.
+    </p>
+
+<p><b>Confidentiality</b></p>
+    <p>
+        In this study, we collect anonymous data exclusively. Your ProlificID will be used as an anonymous identifier
+        to make the payments for participation in the study. The data without the ProlificIDs will be analysed and made
+        available in open science repositories after the study’s conclusion.
+    </p>
+<p><b>Payment</b></p>
+    <p>
+        The payment for you participation in this study consists of a guaranteed 1.3 USD participation fee, which will
+        be sent to you shortly after completing it.
+    </p>
+
+    <p>
+        Please note, <span class="text-decoration-underline">if you exit the study before its conclusion, you will
+        forfeit your eligibility for payment</span>.
+    </p>
+    <p><b>Questions about the research project</b></p>
+    <p>
+        If you have questions regarding this study, you may contact:
+        <a href="experimente@umwelt.uni-hannover.de">experimente@umwelt.uni-hannover.de</a>.
+    </p>
+<p><b>Consent</b></p>
+
+    {{ formfield 'consent' }}
+
+    {{ next_button }}
+
+    <script>
+        function isMobile() {
+            const toMatch = [
+                /Android/i,
+                /iPhone/i,
+                /iPad/i,
+            ];
+
+            return toMatch.some((item) => navigator.userAgent.match(item));
+        }
+
+        forminputs.is_mobile.value = isMobile() ? 1 : 0;
+
+    </script>
+
+{{ endblock }}

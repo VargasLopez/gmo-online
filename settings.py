@@ -1,20 +1,31 @@
 from os import environ
 
-SESSION_CONFIG_DEFAULTS = dict(real_world_currency_per_point=1, participation_fee=0)
-SESSION_CONFIGS = [dict(name='exp', num_demo_participants=None, app_sequence=['section_one'])]
+SESSION_CONFIG_DEFAULTS = dict(real_world_currency_per_point=1, participation_fee=1.3)
+SESSION_CONFIGS = [
+    dict(name='gmo',
+         num_demo_participants=15,
+         app_sequence=['consent', 'section_one'],
+         completionlink='https://www.google.com/',
+         ),
+]
 LANGUAGE_CODE = 'en'
 REAL_WORLD_CURRENCY_CODE = 'USD'
 USE_POINTS = True
 DEMO_PAGE_INTRO_HTML = ''
-PARTICIPANT_FIELDS = []
+PARTICIPANT_FIELDS = ['consent']
 SESSION_FIELDS = []
-ROOMS = []
+ROOMS = [
+    dict(
+        name='luh_gmo',
+        display_name='Umweltverhalten Lab'
+    )
+]
 
 ADMIN_USERNAME = 'umweltverhalten'
 # for security, best to set admin password in an environment variable
-ADMIN_PASSWORD = environ.get('OTREE_ADMIN_PASSWORD')
+ADMIN_PASSWORD = environ.get('howdidy1675ouguess3this343isthenotreal75343passwrd2316')
 
-SECRET_KEY = 'blahblah'
+SECRET_KEY = 'thismightwork12553andmightnotwork47652'
 
 # if an app is included in SESSION_CONFIGS, you don't need to list it here
 INSTALLED_APPS = ['otree']
