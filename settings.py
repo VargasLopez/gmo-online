@@ -5,7 +5,7 @@ SESSION_CONFIGS = [
     dict(name='gmo',
          num_demo_participants=15,
          app_sequence=['consent', 'section_one', 'section_two', 'payment_info'],
-         completionlink='https://www.google.com/',
+         completionlink='https://app.prolific.com/submissions/complete?cc=C1D6QBUN',
          ),
 ]
 LANGUAGE_CODE = 'es' #Spanish
@@ -23,9 +23,9 @@ ROOMS = [
 
 ADMIN_USERNAME = 'umweltverhalten'
 # for security, best to set admin password in an environment variable
-ADMIN_PASSWORD = environ.get('howdidy1675ouguess3this343isthenotreal75343passwrd2316')
+ADMIN_PASSWORD = environ.get('dwnwkysfwweaflm2135135203ffsw3230eew23s6788')
 
-SECRET_KEY = 'thismightwork12553andmightnotwork47652'
+SECRET_KEY = 'saewgwe9032402498tvjsmf2039rromg942g'
 
 # if an app is included in SESSION_CONFIGS, you don't need to list it here
 INSTALLED_APPS = ['otree']

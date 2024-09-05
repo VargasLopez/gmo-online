@@ -22,6 +22,7 @@ class Player(BasePlayer):
                                         'anterior, comprendes los términos de tu participación en este estudio y '
                                         'aceptas las condiciones de pago descritas.')
     is_mobile = models.BooleanField()
+    prolific_id = models.StringField(default=str(" "))
 
 class Informed_Consent(Page):
     form_model = 'player'
@@ -31,6 +32,10 @@ class Informed_Consent(Page):
     def before_next_page(player: Player, timeout_happened):
         participant = player.participant
         participant.consent = player.consent
+
+    @staticmethod
+    def before_next_page(self, timeout_happened):
+        self.prolific_id = self.participant.label
 
     def error_message(player: Player, values):
         if values['is_mobile']:
