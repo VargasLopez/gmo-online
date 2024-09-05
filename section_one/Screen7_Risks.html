@@ -1,0 +1,40 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Sección 1</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+<p>
+    ¿Qué tan preocupado estás por los posibles riesgos para la salud del maíz transgénico?
+    (1 = Nada preocupado, 7 = Muy preocupado)
+</p>
+
+<p style="margin: 0.5cm">
+    1 (Nada preocupado) &nbsp;
+    {{ for choice in form.q9 }}
+        {{ choice }}
+    {{ endfor }}
+    &nbsp; 7 (Muy preocupado)
+</p>
+
+<p style="margin: 1.5cm;"></p>
+
+<p>
+    ¿Qué tan preocupado estás por los posibles riesgos ambientales del maíz transgénico?
+    (1 = Nada preocupado, 7 = Muy preocupado)
+</p>
+
+<p style="margin: 0.5cm">
+    1 (Nada preocupado) &nbsp;
+    {{ for choice in form.q10 }}
+        {{ choice }}
+    {{ endfor }}
+    &nbsp; 7 (Muy preocupado)
+</p>
+
+<p style="margin: 1.5cm;"></p>
+
+{{ next_button }}
+
+{{ endblock }}

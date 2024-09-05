@@ -66,6 +66,14 @@ class Player(BasePlayer):
         widget=widgets.RadioSelectHorizontal,
         choices=[1, 2, 3, 4, 5, 6, 7]
     )
+    q9 = models.IntegerField(
+        widget=widgets.RadioSelectHorizontal,
+        choices=[1, 2, 3, 4, 5, 6, 7]
+    )
+    q10 = models.IntegerField(
+        widget=widgets.RadioSelectHorizontal,
+        choices=[1, 2, 3, 4, 5, 6, 7]
+    )
 
 def assign_treatment(player: Player):
     import random
@@ -111,4 +119,8 @@ class Screen6_Sec2(Page):
     form_model = 'player'
     form_fields = ['q7', 'q8']
 
-page_sequence = [Screen1_Attitudes, Screen2_Text, Screen3_Test, Screen4_Main, Screen5_Sec1, Screen6_Sec2]
+class Screen7_Risks(Page):
+    form_model = 'player'
+    form_fields = ['q9', 'q10']
+
+page_sequence = [Screen1_Attitudes, Screen2_Text, Screen3_Test, Screen4_Main, Screen5_Sec1, Screen6_Sec2, Screen7_Risks]
