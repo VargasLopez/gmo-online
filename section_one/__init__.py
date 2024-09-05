@@ -50,6 +50,10 @@ class Player(BasePlayer):
                  [3, 'Preocupaciones culturales y ambientales relacionadas con el maíz transgénico'],
                  [4, 'Evidencia que respalda el maíz transgénico']]
     )
+    q5 = models.IntegerField(
+        widget=widgets.RadioSelectHorizontal,
+        choices=[1, 2, 3, 4, 5, 6, 7]
+    )
 
 
 def assign_treatment(player: Player):
@@ -84,4 +88,8 @@ class Screen3_Test(Page):
     form_model = 'player'
     form_fields = ['q3', 'q4']
 
-page_sequence = [Screen1_Attitudes, Screen2_Text, Screen3_Test]
+class Screen4_Main(Page):
+    form_model = 'player'
+    form_fields = ['q5']
+
+page_sequence = [Screen1_Attitudes, Screen2_Text, Screen3_Test, Screen4_Main]
