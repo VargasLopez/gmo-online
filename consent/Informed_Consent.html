@@ -1,49 +1,49 @@
 {{ extends 'global/Page.html' }}
 {{ block title }}
-<p><b>Informed Consent Letter</b></p>
+<p><b>Consentimiento Informado</b></p>
 {{ endblock }}
 
 {{ block content }}
 
 <input type="hidden" name="is_mobile" id="is_mobile">
 
-<p><b>Procedures</b></p>
+<p><b>El estudio</b></p>
     <p>
-        This study consists of two parts. In the first part, you will read brief texts about a topic and then answer
-        some related questions. In the second part, you will answer questions about yourself.
+        Este estudio consta de dos partes. En la primera parte, leerás breves textos sobre un tema y luego responderás
+        algunas preguntas relacionadas. En la segunda parte, responderás preguntas sobre ti mismo.
     </p>
-<p><b>Participation</b></p>
+<p><b>Tu participación</b></p>
     <p>
-        Participation in this study is entirely voluntary. You have the right to withdraw at any time or refuse to
-        participate without jeopardy to future participation in other studies conducted by us.
-    </p>
-
-    <p>
-        We estimate that your participation will be of a maximum of 10 minutes.
-    </p>
-
-<p><b>Confidentiality</b></p>
-    <p>
-        In this study, we collect anonymous data exclusively. Your ProlificID will be used as an anonymous identifier
-        to make the payments for participation in the study. The data without the ProlificIDs will be analysed and made
-        available in open science repositories after the study’s conclusion.
-    </p>
-<p><b>Payment</b></p>
-    <p>
-        The payment for you participation in this study consists of a guaranteed 1.3 USD participation fee, which will
-        be sent to you shortly after completing it.
+        La participación en este estudio es completamente voluntaria. Tienes el derecho de retirarte en cualquier
+        momento o negarte a participar sin afectar tu participación en futuros estudios realizados por nosotros.
     </p>
 
     <p>
-        Please note, <span class="text-decoration-underline">if you exit the study before its conclusion, you will
-        forfeit your eligibility for payment</span>.
+        Estimamos que tu participación tomará un máximo de 10 minutos.
     </p>
-    <p><b>Questions about the research project</b></p>
+
+<p><b>Confidencialidad</b></p>
     <p>
-        If you have questions regarding this study, you may contact:
+        En este estudio, sólo recopilamos datos anónimos. Tu ProlificID será utilizado como un identificador anónimo
+        para realizar el pago por tu participación en el estudio. Los datos sin los ProlificIDs serán analizados y
+        estarán disponibles en repositorios de ciencia abierta (OSF) al concluir el estudio.
+    </p>
+<p><b>Pago</b></p>
+    <p>
+        El pago por tu participación en este estudio consiste en una cantidad garantizada de 1,3 USD, que se te enviará
+        poco después de completar el estudio.
+    </p>
+
+    <p>
+        Ten en cuenta que, <span class="text-decoration-underline">si abandonas el estudio antes de su conclusión,
+        perderás el derecho a recibir el pago</span>.
+    </p>
+    <p><b>Preguntas sobre el estudio</b></p>
+    <p>
+        Si tienes preguntas sobre este estudio, puedes contactar a:
         <a href="experimente@umwelt.uni-hannover.de">experimente@umwelt.uni-hannover.de</a>.
     </p>
-<p><b>Consent</b></p>
+<p><b>Consentimiento</b></p>
 
     {{ formfield 'consent' }}
 

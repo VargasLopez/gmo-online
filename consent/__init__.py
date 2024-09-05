@@ -16,11 +16,11 @@ class Group(BaseGroup):
     pass
 
 class Player(BasePlayer):
-    consent = models.BooleanField(choices=[[True, 'I Agree'], [False, "I Do Not Agree (If selected, "
-                                                                      "the survey will end."]],
-                                  label='By selecting "I Agree", you confirm that you have read the above information, '
-                                        'understand the terms of your participation in this study, and agree to the '
-                                        'outlined payment conditions. ')
+    consent = models.BooleanField(choices=[[True, 'Estoy de acuerdo'], [False, "No estoy de acuerdo (Si seleccionas "
+                                                                               "esta opción, la encuesta terminará)."]],
+                                  label='Al seleccionar "Estoy de acuerdo", confirmas que has leído la información'
+                                        'anterior, comprendes los términos de tu participación en este estudio y '
+                                        'aceptas las condiciones de pago descritas.')
     is_mobile = models.BooleanField()
 
 class Informed_Consent(Page):
@@ -34,7 +34,7 @@ class Informed_Consent(Page):
 
     def error_message(player: Player, values):
         if values['is_mobile']:
-            return "Sorry, this experiment does not allow mobile browsers."
+            return "Lo sentimos, este estudio no permite el uso de teléfonos celulares."
 
 class No_Consent(Page):
     @staticmethod

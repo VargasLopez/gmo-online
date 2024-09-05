@@ -1,11 +1,24 @@
 {{ extends 'global/Page.html' }}
 {{ block title }}
-<p><b>Section 1</b></p>
+<p><b>Sección 1</b></p>
 {{ endblock }}
 
 {{ block content }}
 
-{{ formfields }}
+<p>
+    En una escala de 1 (Totalmente en contra) a 7 (Totalmente a favor), ¿qué opinas sobre el uso de alimentos
+    genéticamente modificados (e.g. alimentos transgénicos) en general?
+</p>
+
+<p style="margin: 0.5cm">
+    1 (Totalmente en contra) &nbsp;
+    {{ for choice in form.q1 }}
+        {{ choice }}
+    {{ endfor }}
+    &nbsp; 7 (Totalmente a favor)
+</p>
+
+<p style="margin: 1.5cm;"></p>
 
 {{ next_button }}
 

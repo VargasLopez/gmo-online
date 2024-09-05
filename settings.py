@@ -8,7 +8,7 @@ SESSION_CONFIGS = [
          completionlink='https://www.google.com/',
          ),
 ]
-LANGUAGE_CODE = 'en'
+LANGUAGE_CODE = 'es' #Spanish
 REAL_WORLD_CURRENCY_CODE = 'USD'
 USE_POINTS = True
 DEMO_PAGE_INTRO_HTML = ''
