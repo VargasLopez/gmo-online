@@ -1,0 +1,40 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Sección 1</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+<p>
+    ¿Qué tan importante es considerar el patrimonio cultural al tomar decisiones sobre políticas alimentarias?
+    (1 = Nada importante, 7 = Muy importante)
+</p>
+
+<p style="margin: 0.5cm">
+    1 (Nada importante) &nbsp;
+    {{ for choice in form.q7 }}
+        {{ choice }}
+    {{ endfor }}
+    &nbsp; 7 (Muy importante)
+</p>
+
+<p style="margin: 1.5cm;"></p>
+
+<p>
+    ¿Crees que las variedades nativas de maíz en México necesitan protección contra el maíz transgénico?
+    (1 = Totalmente en desacuerdo, 7 = Totalmente de acuerdo)
+</p>
+
+<p style="margin: 0.5cm">
+    1 (Totalmente en desacuerdo) &nbsp;
+    {{ for choice in form.q8 }}
+        {{ choice }}
+    {{ endfor }}
+    &nbsp; 7 (Totalmente de acuerdo)
+</p>
+
+<p style="margin: 1.5cm;"></p>
+
+{{ next_button }}
+
+{{ endblock }}
