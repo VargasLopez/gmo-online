@@ -34,6 +34,22 @@ class Player(BasePlayer):
         choices=[1, 2, 3, 4, 5, 6, 7]
     )
     framing = models.IntegerField()
+    q3 = models.IntegerField(
+        widget=widgets.RadioSelect,
+        label='¿Qué acción reciente ha tomado México con respecto al maíz transgénico?',
+        choices=[[1, 'Aumentar la producción de maíz transgénico'],
+                 [2, 'Prohibir el maíz transgénico para el consumo humano'],
+                 [3, 'Promover el maíz transgénico como parte de la gastronomía tradicional'],
+                 [4, 'Ninguna acción con respecto al maíz transgénico']]
+    )
+    q4 = models.IntegerField(
+        widget=widgets.RadioSelect,
+        label='¿Cuál fue la principal preocupación discutida en el texto que leíste?',
+        choices=[[1, 'Beneficios económicos del maíz transgénico'],
+                 [2, 'Riesgos para la salud del maíz transgénico'],
+                 [3, 'Preocupaciones culturales y ambientales relacionadas con el maíz transgénico'],
+                 [4, 'Evidencia que respalda el maíz transgénico']]
+    )
 
 
 def assign_treatment(player: Player):
@@ -52,7 +68,7 @@ def assign_treatment(player: Player):
     svars['treatments'][treatment] += 1
 
 
-class Questions(Page):
+class Screen1_Attitudes(Page):
     form_model = 'player'
     form_fields = ['q1', 'q2']
 
@@ -61,7 +77,11 @@ class Questions(Page):
         participant = player.participant
         assign_treatment(player)
 
-class Text(Page):
+class Screen2_Text(Page):
     form_model = 'player'
 
-page_sequence = [Questions, Text]
+class Screen3_Test(Page):
+    form_model = 'player'
+    form_fields = ['q3', 'q4']
+
+page_sequence = [Screen1_Attitudes, Screen2_Text, Screen3_Test]
