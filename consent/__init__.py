@@ -18,7 +18,7 @@ class Group(BaseGroup):
 class Player(BasePlayer):
     consent = models.BooleanField(choices=[[True, 'Estoy de acuerdo'], [False, "No estoy de acuerdo (Si seleccionas "
                                                                                "esta opción, la encuesta terminará)."]],
-                                  label='Al seleccionar "Estoy de acuerdo", confirmas que has leído la información'
+                                  label='Al seleccionar "Estoy de acuerdo", confirmas que has leído la información '
                                         'anterior, comprendes los términos de tu participación en este estudio y '
                                         'aceptas las condiciones de pago descritas.')
     is_mobile = models.BooleanField()

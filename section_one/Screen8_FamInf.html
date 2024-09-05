@@ -1,0 +1,40 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Sección 1</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+<p>
+    ¿Qué tan familiarizado estabas con el tema del maíz transgénico antes de este estudio?
+    (1 = Nada familiarizado, 7 = Muy familiarizado)
+</p>
+
+<p style="margin: 0.5cm">
+    1 (Nada familiarizado) &nbsp;
+    {{ for choice in form.q11 }}
+        {{ choice }}
+    {{ endfor }}
+    &nbsp; 7 (Muy familiarizado)
+</p>
+
+<p style="margin: 1.5cm;"></p>
+
+<p>
+    ¿Crees que es importante que los consumidores tengan el derecho a saber si sus alimentos contienen organismos
+    transgénicos? (1 = Para nada importante, 7 = Muy importante)
+</p>
+
+<p style="margin: 0.5cm">
+    1 (Para nada importante) &nbsp;
+    {{ for choice in form.q12 }}
+        {{ choice }}
+    {{ endfor }}
+    &nbsp; 7 (Muy importante)
+</p>
+
+<p style="margin: 1.5cm;"></p>
+
+{{ next_button }}
+
+{{ endblock }}
