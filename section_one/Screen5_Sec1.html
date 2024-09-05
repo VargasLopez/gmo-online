@@ -1,0 +1,60 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Sección 1</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+                <style>
+                    .mgslider-wrapper {
+                        border-spacing: 10px;
+                    }
+                    .mgslider-limit {
+                        width: 10%;
+                        min-width: 75px;
+                        height: 40px;
+                        margin: 100px;
+                        text-align: center;
+                        background: #eee;
+                        border: 1px solid #888;
+                    }
+                    .mgslider-limit, .mgslider-value {
+                        font-variant-numeric: tabular-nums;
+                    }
+                    .mgslider-before {
+                        height: 16px;
+                        width: 100%;
+                        background: #1e5bff;
+                    }
+                    .mgslider-feedback {
+                        -webkit-user-select: none;
+                        -ms-user-select: none;
+                        user-select: none;
+                        display: none;
+                    }
+                </style>
+
+    <p style="margin-bottom:0.5cm;"></p>
+
+        <p>¿Qué porcentaje de personas que viven en México crees que apoya la prohibición del maíz transgénico?
+            (0 = Nadie, 100 = Todos)</p>
+        <div id="sliders_here">
+        </div>
+        <p style="margin-bottom:0.5cm;"></p>
+        <p id="custom_feedback"></p>
+
+        <script src="{{ static 'mgslider.js' }}"></script>
+
+            <script>
+                $(document).ready(function() {
+                    slider1 = new mgslider("q6", 0, 100, 1);
+                    slider1.print(document.getElementById("sliders_here"));
+                    slider1.hook = function(slider, value) {
+                        document.getElementById("custom_feedback").innerHTML = `` + value+ `%`;
+                    }
+                });
+            </script>
+
+{{ next_button }}
+
+{{ endblock }}

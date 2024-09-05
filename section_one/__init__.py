@@ -54,6 +54,10 @@ class Player(BasePlayer):
         widget=widgets.RadioSelectHorizontal,
         choices=[1, 2, 3, 4, 5, 6, 7]
     )
+    q6 = models.IntegerField(
+        max=100,
+        min=0
+    )
 
 
 def assign_treatment(player: Player):
@@ -92,4 +96,8 @@ class Screen4_Main(Page):
     form_model = 'player'
     form_fields = ['q5']
 
-page_sequence = [Screen1_Attitudes, Screen2_Text, Screen3_Test, Screen4_Main]
+class Screen5_Sec1(Page):
+    form_model = 'player'
+    form_fields = ['q6']
+
+page_sequence = [Screen1_Attitudes, Screen2_Text, Screen3_Test, Screen4_Main, Screen5_Sec1]
