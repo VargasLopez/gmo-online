@@ -4,7 +4,7 @@ SESSION_CONFIG_DEFAULTS = dict(real_world_currency_per_point=1, participation_fe
 SESSION_CONFIGS = [
     dict(name='gmo',
          num_demo_participants=15,
-         app_sequence=['consent', 'section_one', 'section_two'],
+         app_sequence=['consent', 'section_one', 'section_two', 'payment_info'],
          completionlink='https://www.google.com/',
          ),
 ]

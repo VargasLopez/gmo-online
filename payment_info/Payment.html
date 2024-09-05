@@ -1,0 +1,36 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+¡Gracias por participar en este estudio!
+{{ endblock }}
+
+{{ block content }}
+
+<div class="panel panel-default" style="margin-bottom:10px">
+    <div class="panel-body">
+        </p>
+        <p><em>
+            Si tienes preguntas sobre este estudio, puedes contactar a:
+            <a href="experimente@umwelt.uni-hannover.de">experimente@umwelt.uni-hannover.de</a>.
+        </em>
+        </p>
+
+        <p>
+            En el siguiente espacio, puedes compartir cualquier pensamiento adicional sobre lo que piensas del maíz
+            transgénico y su prohibición en México.
+        </p>
+
+        <p>
+          <textarea class="form-control" rows="4" id="id_commentmore" name="commentmore"></textarea>
+        {% formfield_errors 'commentmore' %}
+        </p>
+
+        <p>
+            <b>Haz clic en el botón siguiente para finalizar tu participación y ser redirigido a Prolific.</b>
+        </p>
+
+        {{ next_button }}
+
+    </div>
+</div>
+
+{{ endblock }}
