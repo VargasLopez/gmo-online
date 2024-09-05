@@ -1,9 +1,7 @@
-from os import environ
-
 SESSION_CONFIG_DEFAULTS = dict(real_world_currency_per_point=1, participation_fee=1.3)
 SESSION_CONFIGS = [
     dict(name='gmo',
-         num_demo_participants=15,
+         num_demo_participants=50,
          app_sequence=['consent', 'section_one', 'section_two', 'payment_info'],
          completionlink='https://app.prolific.com/submissions/complete?cc=C1D6QBUN',
          ),
@@ -23,9 +21,9 @@ ROOMS = [
 
 ADMIN_USERNAME = 'umweltverhalten'
 # for security, best to set admin password in an environment variable
-ADMIN_PASSWORD = environ.get('dwnwkysfwweaflm2135135203ffsw3230eew23s6788')
+ADMIN_PASSWORD = "howdidyouknowthepassswordjajaja21514"
 
-SECRET_KEY = 'saewgwe9032402498tvjsmf2039rromg942g'
+SECRET_KEY = 'saewgwe9032402498tvjs'
 
 # if an app is included in SESSION_CONFIGS, you don't need to list it here
 INSTALLED_APPS = ['otree']
