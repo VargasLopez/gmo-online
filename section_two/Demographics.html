@@ -1,0 +1,25 @@
+{{ extends 'global/Page.html' }}
+{{ block title }}
+<p><b>Sección 2</b></p>
+{{ endblock }}
+
+{{ block content }}
+
+<p>
+    En una escala de 1 (Nada importante) a 7 (Muy importante), ¿qué tan importante es tu herencia mexicana para tu
+    identidad personal?
+</p>
+
+<p style="margin: 0.5cm">
+    1 (Nada importante) &nbsp;
+    {{ for choice in form.q13 }}
+        {{ choice }}
+    {{ endfor }}
+    &nbsp; 7 (Muy importante)
+</p>
+
+<p style="margin: 1.5cm;"></p>
+
+{{ next_button }}
+
+{{ endblock }}

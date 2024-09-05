@@ -4,7 +4,7 @@ SESSION_CONFIG_DEFAULTS = dict(real_world_currency_per_point=1, participation_fe
 SESSION_CONFIGS = [
     dict(name='gmo',
          num_demo_participants=15,
-         app_sequence=['consent', 'section_one'],
+         app_sequence=['consent', 'section_one', 'section_two'],
          completionlink='https://www.google.com/',
          ),
 ]
@@ -12,7 +12,7 @@ LANGUAGE_CODE = 'es' #Spanish
 REAL_WORLD_CURRENCY_CODE = 'USD'
 USE_POINTS = True
 DEMO_PAGE_INTRO_HTML = ''
-PARTICIPANT_FIELDS = ['consent']
+PARTICIPANT_FIELDS = ['consent', 'framing']
 SESSION_FIELDS = []
 ROOMS = [
     dict(

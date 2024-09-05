@@ -20,6 +20,21 @@
 
 <p style="margin: 1.5cm;"></p>
 
+<p>
+    En una escala de 1 (Nada importante) a 7 (Muy importante), ¿qué tan importante crees que es el maíz para
+    la cultura y el patrimonio de México?
+</p>
+
+<p style="margin: 0.5cm">
+    1 (Nada importante) &nbsp;
+    {{ for choice in form.q2 }}
+        {{ choice }}
+    {{ endfor }}
+    &nbsp; 7 (Muy importante)
+</p>
+
+<p style="margin: 1.5cm;"></p>
+
 {{ next_button }}
 
 {{ endblock }}
