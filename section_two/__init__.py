@@ -60,7 +60,7 @@ class Player(BasePlayer):
     q21 = models.StringField(choices=['Aguascalientes', 'Baja California', 'Baja California Sur', 'Campeche', 'Chiapas',
                                       'Chihuahua', 'Ciudad de México', 'Coahuila de Zaragoza', 'Colima', 'Durango',
                                       'Estado de México', 'Guanajuato', 'Guerrero', 'Hidalgo', 'Jalisco',
-                                      'Michoacan de Ocampo', 'Morelos', 'Nayarit', 'Nuevo León', 'Oaxaca', 'Puebla',
+                                      'Michoacán de Ocampo', 'Morelos', 'Nayarit', 'Nuevo León', 'Oaxaca', 'Puebla',
                                       'Querétaro', 'Quintana Roo', 'San Luis Potosí', 'Sinaloa', 'Sonora', 'Tabasco',
                                       'Tamaulipas', 'Tlaxcala', 'Veracruz de Ignacio de la Llave', 'Yucatán',
                                       'Zacatecas'],

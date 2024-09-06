@@ -25,6 +25,7 @@ class Group(BaseGroup):
     pass
 
 class Player(BasePlayer):
+    prolific_id = models.StringField(default=str(" "))
     q1 = models.IntegerField(
         widget=widgets.RadioSelectHorizontal,
         choices=[1, 2, 3, 4, 5, 6, 7]
@@ -86,6 +87,10 @@ class Player(BasePlayer):
         widget=widgets.RadioSelectHorizontal,
         choices=[1, 2, 3, 4, 5, 6, 7]
     )
+
+    @staticmethod
+    def before_next_page(self, timeout_happened):
+        self.prolific_id = self.participant.label
 
 def assign_treatment(player: Player):
     import random

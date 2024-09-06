@@ -41,7 +41,7 @@
         <div id="sliders_here">
         </div>
         <p style="margin-bottom:0.5cm;"></p>
-        <p id="custom_feedback"></p>
+        <p id="custom_feedback" style="text-align: center;"></p>
 
         <script src="{{ static 'mgslider.js' }}"></script>
 
@@ -50,7 +50,8 @@
                     slider1 = new mgslider("q6", 0, 100, 1);
                     slider1.print(document.getElementById("sliders_here"));
                     slider1.hook = function(slider, value) {
-                        document.getElementById("custom_feedback").innerHTML = `` + value+ `%`;
+                        document.getElementById("custom_feedback").innerHTML = `` + value+ `% de las personas
+                        que viven en México apoyan la prohibición al maíz transgénico para consumo humano`;
                     }
                 });
             </script>

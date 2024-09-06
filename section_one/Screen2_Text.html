@@ -7,62 +7,76 @@
 
 <p>
     Estás a punto de leer un texto sobre el maíz genéticamente modificado (e.g. maíz transgénico).
-    Por favor, lee la información cuidadosamente.
+    Por favor, lee la información cuidadosamente y una vez que termines presiona el botón <i>Siguiente</i>.
 </p>
 
-    {% if participant.framing == 0 %}
-        <p>
-            El maíz transgénico se ha desarrollado principalmente para mejorar los rendimientos de los cultivos y
-            resistir plagas. Diversos estudios sugieren que el maíz transgénico es seguro para el consumo humano y no
-            representa un riesgo significativo para el medio ambiente.
-        </p>
+<!-- Wrap the box and button in a parent div to control alignment -->
+<div style="width: 100%; margin: 0 auto; text-align: center;">
 
-        <p>
-            Muchos países, incluidos los Estados Unidos, han adoptado ampliamente el maíz transgénico debido a sus
-            beneficios para la productividad agrícola y la seguridad alimentaria. Estos países se basan en los mismos
-            estudios científicos que muestran que el maíz transgénico no daña la salud humana ni el medio ambiente.
-            Sin embargo, el debate reciente se ha enfocado en los posibles impactos a largo plazo en la salud y el
-            medio ambiente.
-        </p>
+    <div style="background-color: #f0f0f0; padding: 15px; border-radius: 5px; text-align: justify; width: 100%;">
 
-        <p>
-            Siguiendo un principio precautorio, México prohibió recientemente el maíz transgénico para el consumo
-            humano, alegando que los riesgos potenciales a largo plazo no se conocen con certeza y argumentando la
-            necesidad de proteger la agricultura del país, así como la amplia variedad de maíz nativo que existe en
-            la región.
-        </p>
+        {% if participant.framing == 0 %}
+            <p>
+                El maíz transgénico se ha desarrollado principalmente para mejorar los rendimientos de los cultivos y
+                resistir plagas. Diversos estudios sugieren que el maíz transgénico es seguro para el consumo humano y no
+                representa un riesgo significativo para el medio ambiente.
+            </p>
 
-    {% else %}
-        <p>
-            El maíz transgénico se ha desarrollado principalmente para mejorar los rendimientos de los cultivos y
-            resistir plagas. Diversos estudios sugieren que el maíz transgénico es seguro para el consumo humano y no
-            representa un riesgo significativo para el medio ambiente.
-        </p>
+            <p>
+                Muchos países, incluidos los Estados Unidos, han adoptado ampliamente el maíz transgénico debido a sus
+                beneficios para la productividad agrícola y la seguridad alimentaria. Estos países se basan en los mismos
+                estudios científicos que muestran que el maíz transgénico no daña la salud humana ni el medio ambiente.
+                Sin embargo, el debate reciente se ha enfocado en los posibles impactos a largo plazo en la salud y el
+                medio ambiente.
+            </p>
 
-        <p>
-            Por otro lado, el maíz nativo, tiene un profundo significado cultural e histórico en México, donde se ha
-            cultivado durante miles de años. Para muchos mexicanos, el maíz nativo no es solo un cultivo; es un símbolo
-            de identidad nacional, con sus diversas variedades desempeñando un papel central en tradiciones, rituales y
-            la gastronomía. En las zonas rurales de México, las familias transmiten semillas de maíz nativo a través de
-            generaciones, preservando la rica biodiversidad que ha sostenido a sus comunidades durante siglos.
-        </p>
+            <p>
+                Siguiendo un principio precautorio, México prohibió recientemente el maíz transgénico para el consumo
+                humano, alegando que los riesgos potenciales a largo plazo no se conocen con certeza y argumentando la
+                necesidad de proteger la agricultura del país, así como la amplia variedad de maíz nativo que existe en
+                la región.
+            </p>
 
-        <p>
-            En tiempo reciente, ha habido una creciente preocupación de que el maíz transgénico podría amenazar esta
-            diversidad al contaminar las variedades nativas y dañar las prácticas agrícolas tradicionales. Imagina un
-            futuro en el que los colores vibrantes y sabores únicos de las variedades nativas de maíz sean reemplazados
-            por cepas uniformes de maíz transgénico, lo que llevaría a la pérdida de un legado cultural que ha dado
-            forma a la historia y el estilo de vida de México.
-        </p>
+        {% else %}
+            <p>
+                El maíz transgénico se ha desarrollado principalmente para mejorar los rendimientos de los cultivos y
+                resistir plagas. Diversos estudios sugieren que el maíz transgénico es seguro para el consumo humano y no
+                representa un riesgo significativo para el medio ambiente.
+            </p>
 
-        <p>
-            Para proteger su patrimonio agrícola único y garantizar la supervivencia de sus variedades nativas, México
-            prohibió recientemente el maíz transgénico para el consumo humano. Esta decisión refleja un esfuerzo más
-            amplio por salvaguardar no solo la salud física de su gente, sino también el alma cultural y agrícola de
-            la nación.
-        </p>
-    {% endif %}
+            <p>
+                Por otro lado, el maíz nativo, tiene un profundo significado cultural e histórico en México, donde se ha
+                cultivado durante miles de años. Para muchos mexicanos, el maíz nativo no es solo un cultivo; es un símbolo
+                de identidad nacional, con sus diversas variedades desempeñando un papel central en tradiciones, rituales y
+                la gastronomía. En las zonas rurales de México, las familias transmiten semillas de maíz nativo a través de
+                generaciones, preservando la rica biodiversidad que ha sostenido a sus comunidades durante siglos.
+            </p>
 
-{{ next_button }}
+            <p>
+                En tiempo reciente, ha habido una creciente preocupación de que el maíz transgénico podría amenazar esta
+                diversidad al contaminar las variedades nativas y dañar las prácticas agrícolas tradicionales. Imagina un
+                futuro en el que los colores vibrantes y sabores únicos de las variedades nativas de maíz sean reemplazados
+                por cepas uniformes de maíz transgénico, lo que llevaría a la pérdida de un legado cultural que ha dado
+                forma a la historia y el estilo de vida de México.
+            </p>
+
+            <p>
+                Para proteger su patrimonio agrícola único y garantizar la supervivencia de sus variedades nativas, México
+                prohibió recientemente el maíz transgénico para el consumo humano. Esta decisión refleja un esfuerzo más
+                amplio por salvaguardar no solo la salud física de su gente, sino también el alma cultural y agrícola de
+                la nación.
+            </p>
+        {% endif %}
+
+    </div>
+
+    <!-- Center the "Siguiente" button -->
+    <p style="margin: 0.5cm;"></p>
+
+    <div style="text-align: center;">
+        {{ next_button }}
+    </div>
+
+</div>
 
 {{ endblock }}
