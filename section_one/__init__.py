@@ -88,10 +88,6 @@ class Player(BasePlayer):
         choices=[1, 2, 3, 4, 5, 6, 7]
     )
 
-    @staticmethod
-    def before_next_page(self, timeout_happened):
-        self.prolific_id = self.participant.label
-
 def assign_treatment(player: Player):
     import random
     svars = player.session.vars
@@ -123,6 +119,10 @@ class Screen2_Text(Page):
 class Screen3_Test(Page):
     form_model = 'player'
     form_fields = ['q3', 'q4']
+
+    @staticmethod
+    def before_next_page(self, timeout_happened):
+        self.prolific_id = self.participant.label
 
 class Screen4_Main(Page):
     form_model = 'player'
