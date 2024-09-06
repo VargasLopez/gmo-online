@@ -50,7 +50,7 @@
                     slider1 = new mgslider("q6", 0, 100, 1);
                     slider1.print(document.getElementById("sliders_here"));
                     slider1.hook = function(slider, value) {
-                        document.getElementById("custom_feedback").innerHTML = `` + value+ `% de las personas
+                        document.getElementById("custom_feedback").innerHTML = `<b>` + value + `%</b> de las personas
                         que viven en México apoyan la prohibición al maíz transgénico para consumo humano`;
                     }
                 });
