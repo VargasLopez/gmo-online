@@ -34,10 +34,21 @@
                     }
                 </style>
 
+<!-- Check if there are errors on the q6 field -->
+{% if form.q6.errors %}
+    <div class="alert alert-danger">
+        Antes de presionar 'Siguiente', por favor, presiona la barra azul para que veas tu respuesta y recorre el punto hasta que llegues al porcentaje que tú estimes.
+    </div>
+{% endif %}
+
     <p style="margin-bottom:0.5cm;"></p>
 
         <p>¿Qué porcentaje de personas que viven en México crees que apoya la prohibición del maíz transgénico?
             (0 = Nadie, 100 = Todos)</p>
+        <p>
+            <i>Presiona la barra azul para que veas tu respuesta y
+                recorre el punto hasta que llegues al porcentaje que tú estimes</i>
+        </p>
         <div id="sliders_here">
         </div>
         <p style="margin-bottom:0.5cm;"></p>

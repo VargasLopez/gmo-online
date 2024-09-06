@@ -47,9 +47,9 @@ class Player(BasePlayer):
         widget=widgets.RadioSelect,
         label='¿Cuál fue la principal preocupación discutida en el texto que leíste?',
         choices=[[1, 'Beneficios económicos del maíz transgénico'],
-                 [2, 'Riesgos para la salud del maíz transgénico'],
+                 [2, 'Riesgos ambientales del maíz transgénico'],
                  [3, 'Preocupaciones culturales y ambientales relacionadas con el maíz transgénico'],
-                 [4, 'Evidencia que respalda el maíz transgénico']]
+                 [4, 'Evidencia científica y debates sobre el maíz transgénico']]
     )
     q5 = models.IntegerField(
         widget=widgets.RadioSelectHorizontal,

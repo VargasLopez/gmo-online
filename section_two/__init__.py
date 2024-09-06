@@ -16,7 +16,12 @@ class Group(BaseGroup):
     pass
 
 class Player(BasePlayer):
-    q14 = models.IntegerField(label='¿Qué edad tienes?', max=100, min=18)
+    q14 = models.IntegerField(label='¿Qué edad tienes?',
+                              max=100,
+                              min=18,
+                              error_messages={
+                                  'required': 'Por favor, ingresa tu edad.'
+                              })
     q15 = models.IntegerField(choices=[[0, 'Mujer'],
                                        [1, 'Hombre'],
                                        [2, 'No binario'],
