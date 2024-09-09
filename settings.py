@@ -3,7 +3,7 @@ SESSION_CONFIGS = [
     dict(name='gmo',
          num_demo_participants=50,
          app_sequence=['consent', 'section_one', 'section_two', 'payment_info'],
-         completionlink='https://app.prolific.com/submissions/complete?cc=C1D6QBUN',
+         completionlink='https://app.prolific.com/submissions/complete?cc=C1DMI39G',
          ),
 ]
 LANGUAGE_CODE = 'es' #Spanish
